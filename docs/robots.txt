@@ -31,6 +31,5 @@ Disallow:
 User-agent: *
 Disallow: 
 Crawl-delay: 5
-Disallow: /admin
-Sitemap: https://talentsearchinitiative.click/sitemap.xml
+Sitemap: https://hypenyota.com/mysites.xml
 
