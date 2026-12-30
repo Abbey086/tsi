@@ -531,6 +531,7 @@
   </div>
 
   <!-- Hero / image carousel -->
+  <p data-text="announcement" hidden class="relative z-20 bg-[#ffc83d] text-[#030a2e] text-center font-bold pt-24 pb-3 px-4"></p>
   <section class="hero">
     <div class="hero-slide active"><img src="gallery/model_1.jpg" alt="Hypenyota Model 1"></div>
     <div class="hero-slide"><img src="gallery/model_2.jpg" alt="Hypenyota Model 2"></div>
@@ -662,7 +663,7 @@
           </a>
         </div>
 
-        <div class="modeling-board">
+        <div class="modeling-board" id="model-board">
           <figure class="modeling-card">
             <img src="gallery/model_1.jpg" alt="Model 1" loading="lazy">
             <figcaption class="modeling-label">Model 01</figcaption>
@@ -826,6 +827,25 @@
   </section>
 
   <!-- CTA -->
+  <section class="section bg-[#030a2e] text-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<p class="font-bold text-[#ffc83d]">TALENT WE MANAGE</p>
+<h2 class="text-3xl sm:text-5xl font-extrabold mt-2" data-text="talent_heading">Music. Dance. Style. Stage.</h2>
+<p class="mt-4 max-w-2xl text-gray-300" data-text="talent_intro">Hypenyota Entertainment manages and develops artists, dancers, models and performers, from first audition to bookings.</p>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10"><a href="contact.html" class="group relative block overflow-hidden rounded-3xl aspect-[3/4] bg-gradient-to-br from-[#d5101c] to-[#5b0b4d] text-white">
+<img src="img/talent-music.jpg" alt="Music artists" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" onerror="this.remove()">
+<div class="absolute inset-0 p-5 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent"><i class="ri-mic-line text-3xl"></i><h3 class="font-bold text-xl mt-2">Music artists</h3><p class="text-sm text-white/80">Singers, rappers and instrumentalists.</p></div></a><a href="programs.html" class="group relative block overflow-hidden rounded-3xl aspect-[3/4] bg-gradient-to-br from-[#0b3fb8] to-[#06b6d4] text-white">
+<img src="img/talent-dance.jpg" alt="Dance" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" onerror="this.remove()">
+<div class="absolute inset-0 p-5 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent"><i class="ri-music-2-line text-3xl"></i><h3 class="font-bold text-xl mt-2">Dance</h3><p class="text-sm text-white/80">Solo dancers and crews for stage and screen.</p></div></a><a href="#model-board" class="group relative block overflow-hidden rounded-3xl aspect-[3/4] bg-gradient-to-br from-[#f59e0b] to-[#d5101c] text-white">
+<img src="img/talent-models.jpg" alt="Models" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" onerror="this.remove()">
+<div class="absolute inset-0 p-5 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent"><i class="ri-camera-line text-3xl"></i><h3 class="font-bold text-xl mt-2">Models</h3><p class="text-sm text-white/80">Runway, photo and brand work.</p></div></a><a href="programs.html" class="group relative block overflow-hidden rounded-3xl aspect-[3/4] bg-gradient-to-br from-[#7c3aed] to-[#0b3fb8] text-white">
+<img src="img/talent-stage.jpg" alt="Speakers & performers" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" onerror="this.remove()">
+<div class="absolute inset-0 p-5 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent"><i class="ri-megaphone-line text-3xl"></i><h3 class="font-bold text-xl mt-2">Speakers & performers</h3><p class="text-sm text-white/80">MCs, actors, poets and public speakers.</p></div></a></div>
+<div data-live-wrap hidden><h3 class="text-2xl font-bold mt-14">Meet our artists and dancers</h3><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10" data-live="talents"></div></div>
+<a href="contact.html" class="btn-main mt-10">Book our talent</a></div></section>
+<section class="section" id="models" data-live-wrap hidden><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><h2 class="text-3xl sm:text-5xl font-extrabold">Our models</h2><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10" data-live="models"></div></div></section>
+<section class="section bg-[#fff7e6]" data-live-wrap hidden><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><h2 class="text-3xl sm:text-5xl font-extrabold">What’s coming up</h2><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10" data-live="events"></div><a href="events.html" class="btn-main mt-8">All events</a></div></section>
+<section class="section"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><h2 class="text-3xl sm:text-5xl font-extrabold">Explore Hypenyota</h2><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10"><a href="about.html" class="rounded-3xl p-6 text-white bg-gradient-to-br from-[#030a2e] to-[#0b3fb8] hover:-translate-y-1 transition"><h3 class="font-bold text-2xl">Our story →</h3><p class="mt-2 text-sm text-white/85">What we stand for and where we are going.</p></a><a href="programs.html" class="rounded-3xl p-6 text-white bg-gradient-to-br from-[#d5101c] to-[#ff7a18] hover:-translate-y-1 transition"><h3 class="font-bold text-2xl">Programs →</h3><p class="mt-2 text-sm text-white/85">Creative, communication and sports pathways.</p></a><a href="events.html" class="rounded-3xl p-6 text-white bg-gradient-to-br from-[#7c3aed] to-[#db2777] hover:-translate-y-1 transition"><h3 class="font-bold text-2xl">Events →</h3><p class="mt-2 text-sm text-white/85">Auditions, showcases and exhibitions.</p></a><a href="gallery.html" class="rounded-3xl p-6 text-white bg-gradient-to-br from-[#0891b2] to-[#0b3fb8] hover:-translate-y-1 transition"><h3 class="font-bold text-2xl">Gallery →</h3><p class="mt-2 text-sm text-white/85">Moments from our journey.</p></a><a href="founder.html" class="rounded-3xl p-6 text-white bg-gradient-to-br from-[#b45309] to-[#f59e0b] hover:-translate-y-1 transition"><h3 class="font-bold text-2xl">Our founder →</h3><p class="mt-2 text-sm text-white/85">Meet Ssebayiga Imran.</p></a><a href="ambassadors.html" class="rounded-3xl p-6 text-white bg-gradient-to-br from-[#be123c] to-[#7c3aed] hover:-translate-y-1 transition"><h3 class="font-bold text-2xl">Ambassadors →</h3><p class="mt-2 text-sm text-white/85">The faces who represent us.</p></a><a href="directors.html" class="rounded-3xl p-6 text-white bg-gradient-to-br from-[#065f46] to-[#0891b2] hover:-translate-y-1 transition"><h3 class="font-bold text-2xl">Directors →</h3><p class="mt-2 text-sm text-white/85">The team leading the work.</p></a><a href="membership.html" class="rounded-3xl p-6 text-white bg-gradient-to-br from-[#d5101c] to-[#030a2e] hover:-translate-y-1 transition"><h3 class="font-bold text-2xl">Membership →</h3><p class="mt-2 text-sm text-white/85">Join the network and grow.</p></a></div></div></section>
+
   <section class="cta">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="cta-inner">
@@ -968,5 +988,6 @@
       }
     }, {passive:true});
   </script>
+<script src="js/live.js"></script>
 </body>
 </html>
