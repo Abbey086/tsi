@@ -21,7 +21,7 @@
     x.setAttribute('aria-label', 'Close'); x.onclick = () => d.close();
     const img = el('img', 'max-h-[80vh] w-auto rounded-2xl'); img.src = ad.image; img.alt = ad.title || 'Advertisement';
     const a = el(safe(ad.link) ? 'a' : 'div'); if (safe(ad.link)) a.href = ad.link;
-    a.append(img); d.append(a, x); document.body.append(d); d.showModal();
+    a.append(img); d.append(a, x); document.body.append(d); d.showModal(); 
   }
   fetch(API).then(r => r.json()).then(data => {
     // Sections with data-live are replaced only when the admin has entries.
